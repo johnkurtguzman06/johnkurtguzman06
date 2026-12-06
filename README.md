@@ -24,5 +24,3 @@ https://sites.google.com/view/johnkurtdeguzman?usp=sharing
 </p>
 
 <a href="https://github.com/johnkurtguzman06">GitHub</a>
-
-<p align="center"><sub>Kurt · Founder profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=johnkurtguzman06">GitSkins</a></sub></p>
