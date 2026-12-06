@@ -14,8 +14,7 @@
 
 ## Products and proof
 
-https://sites.google.com/view/johnkurtdeg
-uzman?usp=sharing
+https://sites.google.com/view/johnkurtdeguzman?usp=sharing
 
 
 ## Start a conversation
